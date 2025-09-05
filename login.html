@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitfusion</title>
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <link rel="stylesheet" href="stylesheets.css"> 
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <a href="login.html" class="Fitfusion">Fitfusion</a>
+    <nav class="nav">
+      <a href="Home Page.html">Home</a> 
+      <a href="Workout.html">Workout</a> 
+      <a href="About.html">About</a> 
+      <a href="Contact.html">Contact</a> 
+    </nav>
+  </header>
+  
+  <!-- Home Section -->
+  <section class="home">
+    <div class="content">
+      <h2>Where Fitness and Lifestyle Come Together</h2>
+      <p>FitFusion is a fitness website created to inspire and guide people on their health and wellness journey. 
+        With structured workout plans, helpful resources, and motivating content, we make it easier for you to stay active, consistent, and healthy.
+      </p>
+      <a href="#" onclick="document.getElementById('signup-toggle').checked = true;">Get Started</a>
+    </div>
+
+    <!-- Form Container -->
+    <div class="form-container">
+      <!-- Hidden radio button for toggle -->
+      <input type="radio" id="signup-toggle" name="form-toggle" class="form-toggle">
+      
+      <!-- Signup Wrapper (comes first in DOM for CSS sibling selector) -->
+      <div class="wrapper-signup">
+        <h2>Create Account</h2>
+        <form>
+          <div class="input-box">
+            <label for="fullname">Full Name</label>
+            <span class="icon"><ion-icon name="person"></ion-icon></span>
+            <input type="text" id="fullname" placeholder="UserNamw or Email" required>
+          </div>
+
+          <div class="input-box">
+            <label for="signup-email">Email Address</label>
+            <span class="icon"><ion-icon name="mail"></ion-icon></span>
+            <input type="email" id="signup-email" placeholder="user@gmail.com" required>
+          </div>
+
+          <div class="input-box">
+            <label for="signup-password">Password</label>
+            <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+            <input type="password" id="signup-password" placeholder="••••••••" required>
+          </div>
+
+          <div class="input-box">
+            <label for="confirm-password">Confirm Password</label>
+            <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+            <input type="password" id="confirm-password" placeholder="••••••••" required>
+          </div>
+
+          <div class="terms-checkbox">
+            <label>
+              <input type="checkbox" id="terms" required> 
+              I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>
+            </label>
+          </div>
+
+          <button type="submit" class="btn">Create Account</button>
+
+          <div class="register-link">
+            <p>Already have an account? <a onclick="document.getElementById('signup-toggle').checked = false;">Login here</a></p>
+          </div>
+        </form>
+      </div>
+<!-- Login Wrapper -->
+<div class="wrapper-login">
+  <h2>Member Login</h2>
+  <form>
+    <div class="input-box">
+      <label for="email">Enter your email</label>
+      <span class="icon"><ion-icon name="mail"></ion-icon></span>
+      <input type="email" id="email" placeholder="your@email.com" required>
+    </div>
+
+    <div class="input-box">
+      <label for="password">Enter your password</label>
+      <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+      <input type="password" id="password" placeholder="••••••••" required>
+    </div>
+
+    <div class="remember-forgot">
+      <label><input type="checkbox"> Remember me</label>
+      <a href="#">Forgot password?</a>
+    </div>
+
+    <!-- Login button with href -->
+    <a href="Admin user.html">
+      <button type="button" class="btn">Login</button>
+    </a>
+
+    <div class="register-link">
+      <p>Not a member? 
+        <a onclick="document.getElementById('signup-toggle').checked = true;">Sign up now</a>
+      </p>
+    </div>
+  </form>
+</div>
+
+</section>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitFusion Pricing</title>
+  <link rel="stylesheet" href="membership.css">
+
+  <!-- Ionicons CDN -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="logo">
+    <a href="homepage.html">FitFusion</a>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="Shop1.html">Shop</a></li>
+      <li><a href="Workout.html">Workouts</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="cart" id="cart-btn">
+    <ion-icon name="bag-outline"></ion-icon>
+  </div>
+</header>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <button class="close-btn" id="close-cart">Close</button>
+  </div>
+  <div class="cart-content" id="cart-content">
+    <div class="cart-item">
+      <img src="https://via.placeholder.com/80" alt="Item">
+      <div class="item-info">
+        <h4>Body move</h4>
+        <p>$120</p>
+        <div class="quantity-control">
+          <button class="decrease">−</button>
+          <span class="quantity">01</span>
+          <button class="increase">+</button>
+        </div>
+      </div>
+      <div class="remove">Remove</div>
+    </div>
+  </div>
+  <div class="cart-footer">
+    <span><i>Total</i> $<span id="total">120</span></span>
+    <button class="checkout-btn" id="checkout-btn">Checkout</button>
+  </div>
+</div>
+
+<!-- Hero Section -->
+<section class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="memb.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="overlay">
+    <h1>Your FitFusion Journey Starts Now</h1>
+    <p>Choose the plan that fits you best and get started</p>
+
+    <div class="plan-buttons">
+      <button>3 MONTHS</button>
+      <button>12 MONTHS</button>
+      <button class="active">LIFETIME <span class="badge">Act Now!</span></button>
+    </div>
+
+    <!-- Pricing Cards -->
+    <section class="pricing">
+      <div class="card">
+        <h2>Training Coach</h2>
+        <p>Build muscle or burn fat with high-intensity training</p>
+        <p class="price">NPR 42,500</p>
+        <p class="access">Lifetime access</p>
+        <button class="btn">Get Access Now</button>
+      </div>
+
+      <div class="card">
+        <h2>Training & Nutrition Bundle</h2>
+        <p>Combine Training and Nutrition Coaches to train smarter and eat better</p>
+        <p class="price">NPR 59,500</p>
+        <p class="access">Lifetime access</p>
+        <button class="btn">Get Access Now</button>
+      </div>
+
+      <div class="card special">
+        <span class="offer">LIMITED TIME OFFER</span>
+        <h2>Super Bundle</h2>
+        <div class="icons">
+          <span>🔥 Training</span>
+          <span>🍏 Nutrition</span>
+          <span>🧘 Mindfulness</span>
+          <span>🤸 Mobility</span>
+          <span>🕉️ Yoga</span>
+        </div>
+        <p>Get limited time access to premium partner apps and maximize your fitness journey <strong>at no extra cost!</strong></p>
+        <p class="price">NPR 79,500</p>
+        <p class="access">Lifetime access</p>
+        <button class="btn special-btn">Get the Super Bundle ➝</button>
+        <button class="btn secondary">Learn more</button>
+      </div>
+    </section>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-left">
+      <h2>FitFusion</h2>
+      <p>Get The FitFusion App</p>
+      <div class="app-buttons">
+        <img src="AppStore.png" alt="App Store">
+        <img src="Googleplay.png" alt="Google Play">
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h3>COMPANY</h3>
+        <ul>
+          <li><a href="homepage.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Workout.html">Workout</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>SUPPORT</h3>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>APP</h3>
+        <ul>
+          <li><a href="login.html">Sign-in</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-social">
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">Twitter</a>
+    <a href="#">YouTube</a>
+  </div>
+
+  <div class="footer-bottom">
+    <div>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+    <p>© 2020 FitFusion Fitness | Site by JB</p>
+  </div>
+</footer>
+
+</body>
+</html>

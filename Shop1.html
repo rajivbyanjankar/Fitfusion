@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitFusion</title>
+<link rel="stylesheet" href="Shop.css">
+</head>
+<body>
+
+  <!-- Ionicons CDN -->
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+<!-- Header -->
+<header>
+  <div class="logo"><a href="homepage.html">FitFusion</a></div>
+  <nav>
+    <ul>
+      <li><a href="Shop1.html">Shop</a></li>
+      <li><a href="Workout.html">Workouts</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="cart" id="cart-btn">
+    <ion-icon name="bag-outline"></ion-icon>
+  </div>
+</header>
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="close-btn" id="close-cart">Close</button>
+    </div>
+    <div class="cart-content" id="cart-content">
+      <div class="cart-item">
+        <img src="https://via.placeholder.com/80" alt="Item">
+        <div class="item-info">
+          <h4>Body move</h4>
+          <p>$120</p>
+          <div class="quantity-control">
+            <button class="decrease">−</button>
+            <span class="quantity">01</span>
+            <button class="increase">+</button>
+          </div>
+        </div>
+        <div class="remove">Remove</div>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <span><i>Total</i> $<span id="total">120</span></span>
+      <button class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <script>
+  const cartBtn = document.getElementById("cart-btn");
+  const cartSidebar = document.getElementById("cart-sidebar");
+  const closeCart = document.getElementById("close-cart");
+  const totalEl = document.getElementById("total");
+  const cartContent = document.getElementById("cart-content");
+  const checkoutBtn = document.getElementById("checkout-btn");
+
+  // Open sidebar
+  cartBtn.addEventListener("click", () => {
+    cartSidebar.classList.add("active");
+  });
+
+  // Close sidebar
+  closeCart.addEventListener("click", () => {
+    cartSidebar.classList.remove("active");
+  });
+
+  // Update total
+  function updateTotal() {
+    let total = 0;
+    document.querySelectorAll(".cart-item").forEach(item => {
+      const price = parseFloat(item.querySelector("p").innerText.replace("$", ""));
+      const quantity = parseInt(item.querySelector(".quantity").innerText);
+      total += price * quantity;
+    });
+    totalEl.innerText = total.toFixed(2);
+
+    // Show "Empty cart" message if no items
+    if (document.querySelectorAll(".cart-item").length === 0) {
+      cartContent.innerHTML = "<p style='text-align:center; margin-top:20px; font-style:italic;'>Your cart is empty</p>";
+    }
+  }
+
+  // Handle quantity and remove
+  cartContent.addEventListener("click", (e) => {
+    if (e.target.classList.contains("increase")) {
+      const qtyEl = e.target.parentElement.querySelector(".quantity");
+      qtyEl.innerText = String(parseInt(qtyEl.innerText) + 1).padStart(2, "0");
+      updateTotal();
+    }
+    if (e.target.classList.contains("decrease")) {
+      const qtyEl = e.target.parentElement.querySelector(".quantity");
+      let qty = parseInt(qtyEl.innerText);
+      if (qty > 1) {
+        qtyEl.innerText = String(qty - 1).padStart(2, "0");
+        updateTotal();
+      }
+    }
+    if (e.target.classList.contains("remove")) {
+      e.target.closest(".cart-item").remove();
+      updateTotal();
+    }
+  });
+
+  // Checkout
+  checkoutBtn.addEventListener("click", () => {
+    if (document.querySelectorAll(".cart-item").length === 0) {
+      alert("Your cart is empty. Please add items first.");
+    } else {
+      alert("✅ Checkout successful! Thank you for your purchase.");
+      cartContent.innerHTML = "<p style='text-align:center; margin-top:20px; font-style:italic;'>Your cart is empty</p>";
+      totalEl.innerText = "0.00";
+    }
+  });
+
+  // Initialize
+  updateTotal();
+</script>
+  <!-- Hero with Video -->
+  <section class="hero">
+    <video autoplay muted loop>
+      <source src="hom video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-text">
+      <h1>One Bar for Every Workout</h1>
+      <button>Watch Video</button>
+    </div>
+<!-- Hero Section -->
+  <section class="hero">
+    <img src="page.jpeg" alt="Hero Image">
+    <h1>SHOP</h1>
+  </section>
+
+ 
+
+
+
+  </section>
+  <!-- Shop Section -->
+<section class="shop-section">
+  <!-- Product 1 -->
+  <div class="product">
+    <img src="exercise ball.jpg" alt="Exercise Ball">
+    <div class="product-info">
+      <h2>Exercise Ball</h2>
+      <p>The All-In-One piece of exercise equipment.</p>
+      <div class="price">Rs.4200</div>
+      <div class="btn-group">
+        <a href="Exercise ball.html" class="btn-buy">Buy now</a>
+        <button class="btn-add-cart">Add to cart</button>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- Product 2 -->
+  <div class="product">
+    <img src="Resistance band.jpg" alt="Resistance Bands">
+    <div class="product-info">
+      <h2>Resistance Bands</h2>
+      <p>Durable resistance bands for strength training.</p>
+      <div class="price">$80</div>
+      <div class="btn-group">
+        <a href="Resistance band.html" class="btn-buy">Buy now</a>
+        <button class="btn-add-cart">Add to cart</button>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- Product 3 -->
+  <div class="product">
+    <img src="handles.jpg" alt="Handles">
+    <div class="product-info">
+      <h2>Handles</h2>
+      <p>The All-In-One piece of exercise equipment.</p>
+      <div class="price">$35</div>
+      <div class="btn-group">
+        <a href="Handels.html" class="btn-buy">Buy now</a>
+        <button class="btn-add-cart">Add to cart</button>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- Product 4 -->
+  <div class="product">
+    <img src="mat.jpg" alt="Exercise Mats">
+    <div class="product-info">
+      <h2>Exercise Mats</h2>
+      <p>The All-In-One piece of exercise equipment.</p>
+      <div class="price">$60</div>
+      <div class="btn-group">
+        <a href="#" class="btn-buy">Buy now</a>
+        <button class="btn-add-cart">Add to cart</button>
+      </div>
+    </div>
+  </div>
+</section>
+    </div>
+  </section>
+   <!-- Portable Gym Hero Section -->
+  <section class="portable-hero">
+    <div class="marquee">
+      <span>- new - new - new - new - new - new -</span>
+    </div>
+    <div class="portable-hero-content">
+      <h1>All-in-one<br>portable gym</h1>
+      <p>Get the most versatile piece of fitness equipment<br>
+        to get a total body workout anywhere</p>
+      <button>Buy Now</button>
+    </div>
+  </section>
+  <!-- Footer -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-left">
+      <h2>FitFusion</h2>
+      <p>Get The FitFusion App</p>
+      <div class="app-buttons">
+        <img src="AppStore.png" alt="App Store">
+        <img src="Googleplay.png" alt="Google Play">
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h3>COMPANY</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Affiliates</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>SUPPORT</h3>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>APP</h3>
+        <ul>
+          <li><a href="#">Sign-in</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-social">
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">Twitter</a>
+    <a href="#">YouTube</a>
+  </div>
+
+  <div class="footer-bottom">
+    <div>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+    <p>© 2020 FitFusion Fitness | Site by JB</p>
+  </div>
+</footer>
+
+
+
+
+</body>
+</html>

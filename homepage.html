@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FitFusion</title>
+  <link rel="stylesheet" href="Home.css">
+
+  <!-- Ionicons CDN -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <style>
+    /* Modal Styles */
+    .video-modal {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+    }
+    .video-modal video {
+      max-width: 90%;
+      max-height: 80%;
+    }
+    .video-modal .close-modal {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-size: 40px;
+      font-weight: bold;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Cart toggle (pure CSS) -->
+<input type="checkbox" id="cart-toggle" hidden>
+<label class="overlay" for="cart-toggle"></label>
+
+<!-- Header -->
+<header>
+  <div class="logo">FitFusion</div>
+  <nav>
+    <ul>
+      <li><a href="Shop1.html">Shop</a></li>
+      <li><a href="Workout.html">Workouts</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Cart button (Ionicon bag) -->
+  <label for="cart-toggle" class="cart" aria-label="Open cart">
+    <ion-icon name="bag-outline"></ion-icon>
+  </label>
+</header>
+
+<!-- Cart Sidebar (CSS only) -->
+<aside class="cart-sidebar">
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <label class="close-btn" for="cart-toggle">Close</label>
+  </div>
+
+  <div class="cart-content">
+    <div class="cart-item">
+      <img src="https://via.placeholder.com/80" alt="Item">
+      <div class="item-info">
+        <h4>Body move</h4>
+        <p>$120</p>
+        <div class="quantity-control" aria-label="Quantity">
+          <button disabled>−</button>
+          <span class="quantity">01</span>
+          <button disabled>+</button>
+        </div>
+      </div>
+      <div class="remove" aria-disabled="true">Remove</div>
+    </div>
+    <p class="cart-note">Totals and quantity controls require JavaScript. This is a CSS-only demo.</p>
+  </div>
+
+  <div class="cart-footer">
+    <span><i>Total</i> $<span id="total">120.00</span></span>
+    <button class="checkout-btn" disabled title="Enable with JS">Checkout</button>
+  </div>
+</aside>
+
+<!-- Hero with Video -->
+<section class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="hom video.mp4" type="video/mp4">
+  </video>
+  <div class="hero-text">
+    <h1>One Bar for Every Workout</h1>
+    <button id="watchBtn" class="btn-watch">Watch Video</button>
+  </div>
+</section>
+
+<!-- Video Modal -->
+<div id="videoModal" class="video-modal">
+  <span class="close-modal">&times;</span>
+  <video controls autoplay>
+    <source src="hom video.mp4" type="video/mp4">
+  </video>
+</div>
+
+<section class="promo">
+  <h2>
+    Get over <strong>150+ gym</strong> quality <br>
+    exercises with the <strong>ultra slim</strong> and <br>
+    <strong>lightweight FitFusion</strong> bar
+  </h2>
+  <a href="Shop1.html" class="promo-btn">Buy Now</a>
+</section>
+
+
+
+<!-- Features Section -->
+<section class="features">
+  <div class="feature-row">
+    <div class="feature-image">
+      <img src="cross.jpg" alt="Reinventing resistance">
+    </div>
+    <div class="feature-text bg-maroon">
+      <div>
+        <h2>Reinventing resistance</h2>
+        <p>We took one of the most versatile pieces of fitness equipment and re-engineered it from the ground up.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature-row">
+    <div class="feature-text bg-teal">
+      <div>
+        <h2>Fitness made for you</h2>
+        <p>Discover a new level of training with workouts designed to adapt to your lifestyle and goals.</p>
+      </div>
+    </div>
+    <div class="feature-image">
+      <img src="situp.jpg" alt="Fitness made for you">
+    </div>
+  </div>
+</section>
+
+<!-- Take Anywhere -->
+<section class="take-anywhere">
+  <div class="image-side">
+    <img src="holding.jpg" alt="Take it Anywhere">
+  </div>
+  <div class="text-side">
+    <h2>Take it<br>anywhere</h2>
+    <p>Pull it apart and break it down to take your personal gym with you wherever you go</p>
+  </div>
+</section>
+
+<!-- Portable Gym Hero Section -->
+<section class="portable-hero">
+  <div class="marquee">
+    <span>- new - new - new - new - new - new -</span>
+  </div>
+
+  <div class="portable-hero-content">
+  <h1>All-in-one<br>portable gym</h1>
+  <p>Get the most versatile piece of fitness equipment<br>
+    to get a total body workout anywhere</p>
+  <a href="membership.html" class="portable-buy-btn">Buy Now</a>
+</div>
+
+
+  <div class="portable-hero-image">
+    <img src="fit.png" alt="Portable Gym">
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-left">
+      <h2>FitFusion</h2>
+      <p>Get The FitFusion App</p>
+      <div class="app-buttons">
+        <img src="AppStore.png" alt="App Store">
+        <img src="Googleplay.png" alt="Google Play">
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h3>COMPANY</h3>
+        <ul>
+          <li><a href="homepage.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Workout.html">Workouts</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>SUPPORT</h3>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>APP</h3>
+        <ul>
+          <li><a href="#">Sign-in</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-social">
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">Twitter</a>
+    <a href="#">YouTube</a>
+  </div>
+
+  <div class="footer-bottom">
+    <div>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+    <p>© 2020 FitFusion Fitness </p>
+  </div>
+</footer>
+
+<script>
+  // Video Modal functionality
+  const watchBtn = document.getElementById("watchBtn");
+  const videoModal = document.getElementById("videoModal");
+  const closeModal = document.querySelector(".close-modal");
+
+  watchBtn.addEventListener("click", () => {
+    videoModal.style.display = "flex";
+  });
+
+  closeModal.addEventListener("click", () => {
+    videoModal.style.display = "none";
+    videoModal.querySelector("video").pause();
+  });
+
+  window.addEventListener("click", (e) => {
+    if (e.target === videoModal) {
+      videoModal.style.display = "none";
+      videoModal.querySelector("video").pause();
+    }
+  });
+</script>
+
+</body>
+</html>

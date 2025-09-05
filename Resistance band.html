@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resistance Band | FitFusion</title>
+  <link rel="stylesheet" href="Resistance Band.css">
+
+  <!-- Ionicons CDN -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="logo"><a href="homepage.html">FitFusion</a></div>
+  <nav>
+    <ul>
+      <li><a href="Shop1.html">Shop</a></li>
+      <li><a href="Workout.html">Workouts</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="cart" id="cart-btn">
+    <ion-icon name="bag-outline"></ion-icon>
+  </div>
+</header>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <button class="close-btn" id="close-cart">Close</button>
+  </div>
+  <div class="cart-content" id="cart-content">
+    <div class="cart-item">
+      <img src="https://via.placeholder.com/80" alt="Item">
+      <div class="item-info">
+        <h4>Body move</h4>
+        <p>$120</p>
+        <div class="quantity-control">
+          <button class="decrease">−</button>
+          <span class="quantity">01</span>
+          <button class="increase">+</button>
+        </div>
+      </div>
+      <div class="remove">Remove</div>
+    </div>
+  </div>
+  <div class="cart-footer">
+    <span><i>Total</i> $<span id="total">120</span></span>
+    <button class="checkout-btn" id="checkout-btn">Checkout</button>
+  </div>
+</div>
+
+<!-- Full Page Image -->
+<div class="hero">
+  <img src="Resistance band.jpg" alt="Resistance Band Product">
+</div>
+
+<!-- Text Section Below Image -->
+<div class="container">
+  <!-- Left Column -->
+  <div class="left">
+    <h1>Resistance Band</h1>
+    <p>A lightweight, durable, and portable resistance band set designed for strength training, stretching, and rehabilitation. Perfect for workouts at home, in the gym, or on the go.</p>
+    <ul>
+      <li>Made from premium natural latex for durability and snap-resistance</li>
+      <li>Available in multiple resistance levels (Light, Medium, Heavy)</li>
+      <li>Suitable for strength training, yoga, pilates, and rehab exercises.</li>
+    </ul>
+  </div>
+
+  <!-- Right Column -->
+  <div class="right">
+    <div class="price">Rs.4200</div>
+    <div class="rating">
+      ★★★☆☆ <span>(3.5 stars) • 10 reviews</span>
+    </div>
+
+    <label for="quantity">Quantity</label>
+    <input type="number" id="quantity" value="1" min="1">
+
+    <button class="btn add-cart">Add to cart</button>
+    <button class="btn buy-now">Buy now</button>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-left">
+      <h2>FitFusion</h2>
+      <p>Get The FitFusion App</p>
+      <div class="app-buttons">
+        <img src="AppStore.png" alt="App Store">
+        <img src="Googleplay.png" alt="Google Play">
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h3>COMPANY</h3>
+        <ul>
+          <li><a href="Home Page.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Affiliates</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>SUPPORT</h3>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>APP</h3>
+        <ul>
+          <li><a href="#">Sign-in</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-social">
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">Twitter</a>
+    <a href="#">YouTube</a>
+  </div>
+
+  <div class="footer-bottom">
+    <div>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+    <p>© 2020 FitFusion Fitness | Site by JB</p> 
+  </div>
+</footer>
+
+<script src="About.js"></script>
+</body>
+</html>

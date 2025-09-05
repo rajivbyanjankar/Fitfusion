@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitFusion - Admin/User</title>
+  <link rel="stylesheet" href="Admin user.css">
+
+</head>
+<body>
+  <!-- Background Video -->
+  <video autoplay muted loop class="video-bg">
+    <source src="Admin user.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <div class="overlay"></div>
+
+  <!-- Login Box -->
+  <div class="container">
+    <h2>FitFusion Access</h2>
+
+    <!-- Role Selection -->
+    <input type="radio" name="role" id="admin-toggle">
+    <input type="radio" name="role" id="user-toggle" checked>
+
+    <div class="toggle-buttons">
+      <label for="admin-toggle">Admin</label>
+      <label for="user-toggle">User</label>
+    </div>
+
+    <!-- Forms -->
+    <div class="forms">
+      <!-- Admin Form -->
+      <div class="form admin-form">
+        <h3>Admin Login</h3>
+        <input type="text" id="admin-id" placeholder="Admin ID" required>
+        <input type="password" id="admin-pass" placeholder="Password" required>
+        <button class="btn" onclick="adminLogin()">Login as Admin</button>
+      </div>
+
+      <!-- User Form -->
+      <div class="form user-form">
+        <h3>User Login</h3>
+        <input type="email" id="user-id" placeholder="User Email" required>
+        <input type="password" id="user-pass" placeholder="Password" required>
+        <button class="btn" onclick="userLogin()">Login as User</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function adminLogin() {
+      const id = document.getElementById("admin-id").value;
+      const pass = document.getElementById("admin-pass").value;
+
+      if (id === "admin" && pass === "12345678") {
+        alert("✅ Admin Login Successful!");
+        
+        window.location.href = "admin.html"; // redirect to admin page
+      } else {
+        alert("❌ Invalid Admin ID or Password!");
+      }
+    }
+
+    function userLogin() {
+      const id = document.getElementById("user-id").value;
+      const pass = document.getElementById("user-pass").value;
+
+      if (id && pass) {
+        alert("✅ User Login Successful!");
+        window.location.href = "user.html"; // redirect to user page
+      } else {
+        alert("❌ Please enter User Email and Password!");
+      }
+    }
+  </script>
+</body>
+</html>
